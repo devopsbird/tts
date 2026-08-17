@@ -1,0 +1,5 @@
+streamlit>=1.50,<2
+google-cloud-texttospeech>=2.27,<3
+google-auth>=2.40,<3
+pypdf>=6,<7
+pydub>=0.25.1,<1
